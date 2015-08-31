@@ -1,7 +1,8 @@
-**Version 1.0.1**
+##### Version 1.0.1
 * Add Travis-CI
-* Better Pod Description
+* Nicer Cocoapod Description
 
-**Version 1.0.0**
+***
+
+##### Version 1.0.0
 * Initial release.
-
